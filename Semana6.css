@@ -1,0 +1,154 @@
+﻿body {
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+    margin: 0;
+    padding: 0;
+    background-color: #f4f4f9;
+    color: #333;
+    transition: background-color 0.3s, color 0.3s;
+}
+
+/* Estilos para o modo escuro */
+body.escuro {
+    background-color: #2c2c2c;
+    color: #f4f4f9;
+}
+
+header {
+    text-align: center;
+    padding: 2rem 0;
+    background-color: #007bff;
+    color: #fff;
+}
+
+main {
+    max-width: 900px;
+    margin: 2rem auto;
+    padding: 0 1rem;
+}
+
+section {
+    background: #fff;
+    padding: 2rem;
+    margin-bottom: 2rem;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+body.escuro section {
+    background: #444;
+}
+
+h2, h3 {
+    border-bottom: 2px solid #ccc;
+    padding-bottom: 0.5rem;
+    margin-bottom: 1rem;
+}
+
+/* Estilos de Botão */
+button {
+    padding: 0.75rem 1.5rem;
+    background-color: #007bff;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 1rem;
+    transition: background-color 0.2s;
+}
+
+button:hover {
+    background-color: #0056b3;
+}
+
+/* Estilos do formulário */
+#cadastroForm {
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+}
+
+.form-grupo {
+    display: flex;
+    flex-direction: column;
+}
+
+input[type="text"],
+input[type="password"] {
+    padding: 0.75rem;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    font-size: 1rem;
+}
+
+.erro {
+    color: #dc3545;
+    font-size: 0.875rem;
+    margin-top: 0.25rem;
+}
+
+.sucesso {
+    color: #28a745;
+    font-weight: bold;
+    text-align: center;
+}
+
+/* Estilos para os elementos interativos */
+.card {
+    background: #f9f9f9;
+    padding: 1rem;
+    border-left: 5px solid #007bff;
+    border-radius: 5px;
+    margin-bottom: 1rem;
+}
+
+body.escuro .card {
+    background: #555;
+    border-left: 5px solid #1e90ff;
+}
+
+.faq-pergunta {
+    cursor: pointer;
+    background-color: #eee;
+    padding: 1rem;
+    border-radius: 5px;
+    transition: background-color 0.2s;
+    user-select: none;
+}
+
+.faq-pergunta:hover {
+    background-color: #ddd;
+}
+
+body.escuro .faq-pergunta {
+    background-color: #666;
+}
+
+body.escuro .faq-pergunta:hover {
+    background-color: #777;
+}
+
+.faq-resposta {
+    display: none;
+    padding: 1rem;
+    margin-top: 0.5rem;
+    background-color: #f0f0f0;
+    border-left: 3px solid #0056b3;
+}
+
+body.escuro .faq-resposta {
+    background-color: #555;
+    border-left: 3px solid #1e90ff;
+}
+
+.faq-resposta.mostrar {
+    display: block;
+}
+
+footer {
+    text-align: center;
+    padding: 1rem;
+    background-color: #333;
+    color: white;
+    margin-top: 2rem;
+}

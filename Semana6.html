@@ -1,0 +1,86 @@
+﻿<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Página Interativa com JavaScript</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>Web Interativa com JavaScript</h1>
+        <p>Autor: Issufo Gulamo</p>
+    </header>
+
+    <main>
+        <section id="secao-eventos">
+            <h2>🎉 Parte 1: Manipulação de Eventos</h2>
+            <div class="card">
+                <button id="meuBotao">Clique em mim!</button>
+                <p id="mensagem"></p>
+            </div>
+        </section>
+
+        ---
+
+        <section id="secao-interatividade">
+            <h2>🎮 Parte 2: Elementos Interativos</h2>
+
+            <div class="card">
+                <h3>Alternador de Modo Claro/Escuro</h3>
+                <button id="toggleModo">Alternar para Modo Escuro</button>
+            </div>
+
+            <div class="card">
+                <h3>Perguntas Frequentes (FAQ)</h3>
+                <div class="faq-container">
+                    <div class="faq-item">
+                        <h4 class="faq-pergunta">O que é a Manipulação do DOM?</h4>
+                        <div class="faq-resposta">
+                            <p>É a capacidade do JavaScript de acessar e modificar o conteúdo, estrutura e estilo de um documento HTML. Isso permite criar interfaces dinâmicas.</p>
+                        </div>
+                    </div>
+                    <div class="faq-item">
+                        <h4 class="faq-pergunta">Como a validação de formulário ajuda?</h4>
+                        <div class="faq-resposta">
+                            <p>Ela garante que os dados enviados pelo usuário estejam no formato correto, evitando erros e melhorando a segurança e a experiência de uso.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        ---
+        
+        <section id="secao-formulario">
+            <h2>📋✅ Parte 3: Validação de Formulário</h2>
+            <form id="cadastroForm" novalidate>
+                <div class="form-grupo">
+                    <label for="nome">Nome:</label>
+                    <input type="text" id="nome" name="nome">
+                    <span class="erro" id="erroNome"></span>
+                </div>
+                <div class="form-grupo">
+                    <label for="email">E-mail:</label>
+                    <input type="text" id="email" name="email">
+                    <span class="erro" id="erroEmail"></span>
+                </div>
+                <div class="form-grupo">
+                    <label for="senha">Senha:</label>
+                    <input type="password" id="senha" name="senha">
+                    <span class="erro" id="erroSenha"></span>
+                </div>
+                <button type="submit">Cadastrar</button>
+                <p id="sucesso" class="sucesso"></p>
+            </form>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2025 Páginas Web Interativas. Todos os direitos reservados.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
